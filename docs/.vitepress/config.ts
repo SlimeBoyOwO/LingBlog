@@ -60,6 +60,10 @@ export default defineConfig({
             link: '/LingBlog/blog/projects/ling-chat/develop/Style-Bert-VITS2模型训练教程',
           },
           {
+            text: '模型配置教程',
+            link: '/LingBlog/blog/projects/ling-chat/develop/llm_guide',
+          },
+          {
             text: '人物创建指南',
             link: '/LingBlog/blog/projects/ling-chat/develop/character_guide',
           },
